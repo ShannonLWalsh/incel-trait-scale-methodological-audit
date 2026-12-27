@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these analytical materials, please cite this software and the associated working paper."
+title: "Incel Trait Scale audit: reproducibility materials"
+type: software
+authors:
+  - family-names: Walsh
+    given-names: Shannon L.
+    orcid: "https://orcid.org/0009-0009-7755-0223"
+version: 1.0.0
+license: MIT
+keywords:
+  - Incel Trait Scale
+  - psychometrics
+  - aggregate-data audit

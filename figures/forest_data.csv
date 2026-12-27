@@ -1,0 +1,5 @@
+outcome,dimension,OR,SE_printed,CI_low_conditional,CI_high_conditional
+Weapon-related,Defeated,0.87,0.12,0.6639111857053693,1.1400621292377158
+Weapon-related,Hateful,2.16,0.32,1.6156508059558157,2.8877527141391433
+Rape-related,Defeated,0.78,0.13,0.5626328325843748,1.0813446439046228
+Rape-related,Hateful,1.99,0.34,1.423701637596977,2.781551903448066

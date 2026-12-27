@@ -1,0 +1,21 @@
+published_descriptor,original_dimension,italian_dimension,audit_semantic_flag
+Defeated,Defeated,Failure,
+Not confident,Defeated,Failure,
+Confused,Defeated,Failure,
+Sad,Defeated,Failure,Depression
+Insecure,Defeated,Failure,Anxiety / distress
+Fearful,Defeated,Failure,Anxiety
+Frustrated,Defeated,Failure,
+Weak,Defeated,Failure,
+Rejected,Defeated,Outcasted,
+Excluded,Defeated,Outcasted,
+Scorned,Defeated,Outcasted,
+Shunned,Defeated,Outcasted,
+Unattractive,Defeated,Outcasted,
+Paranoid,Hateful,Failure,Paranoia
+Hateful,Hateful,Enraged,Hostility
+Resentful,Hateful,Enraged,Resentment
+Vengeful,Hateful,Enraged,Aggressive cognition
+Enraged,Hateful,Enraged,Anger
+Violent,Hateful,Enraged,Aggressive cognition
+Disgusted,Hateful,Removed,
